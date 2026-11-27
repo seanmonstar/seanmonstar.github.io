@@ -384,24 +384,26 @@ a:visited {
     .archive .archive-description {
       margin: 1em 7em;
     }
-	.archive ul.post-list li { list-style: none; }
+	.archive .post-list > li {
+		display: grid;
+		grid-template-columns: 5em minmax(0, 1fr);
+		align-items: baseline;
+		list-style: none;
+	}
 
 	.archive .post-list .date.new {
 		color: black;
 	}
 
 	.archive .post-list .date {
-		float: left;
-		clear: left;
-		width: 4.75em;
 		padding-right: 0.25em;
 		text-align: right;
 	}
 
 	.archive .post-list .post-title {
-		float: left;
 		font-size: 1em;
-		margin-bottom: 0.5em;
+		margin: 0 0 0.5em;
+		overflow-wrap: anywhere;
 	}
     
     /* Previous and Next Links */
@@ -507,8 +509,8 @@ a:visited {
           margin-left: 0;
           margin-right: 0;
       }
-      .archive .post-list .post-title {
-          max-width: 80%;
+      .archive .post-list > li {
+          grid-template-columns: 3em minmax(0, 1fr);
       }
 
     }
