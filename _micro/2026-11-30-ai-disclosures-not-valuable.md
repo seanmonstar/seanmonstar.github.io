@@ -4,6 +4,8 @@ title: AI disclosures provide no value
 tags:
 - open-source
 - llms
+bsky_url: https://bsky.app/profile/did:plc:ax5sh6hthwrelunhn2bfmrsb/post/3n3kcgosu4q2m
+mastodon_url: https://masto.ai/@seanmonstar/117706670757431150
 ---
 I've had a lot of LLM-generated _whatever_ thrown at me. Occasionally, the thrower will disclose they used an LLM to produce it. But that disclosure has basically no value to me.
 
