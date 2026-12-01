@@ -22,11 +22,16 @@ layout: base
   <section>
     <h2>Blogging</h2>
     <p>I write articles about Rust, open source, programming, networking, and being an internet human.</p>
-    <p><strong>Latest:</strong>
-      {% for post in site.posts limit:1 %}
-      <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+    <ul>
+      {% assign essays = site.posts | where_exp: 'post', 'post.hidden != true' %}
+      {% for post in essays limit:2 %}
+      <li>Essay: <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
       {% endfor %}
-    </p>
+      {% assign micros = site.micro | where_exp: 'post', 'post.hidden != true' | sort: 'date' | reverse %}
+      {% for post in micros limit:3 %}
+      <li>Micro: <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
+      {% endfor %}
+    </ul>
     <p>See all in the <a href="/blog">archive</a>.</p>
   </section>
 
