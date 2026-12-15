@@ -4,6 +4,8 @@ title: Contribute human reviews
 tags:
 - llms
 - open-source
+bsky_url: https://bsky.app/profile/did:plc:ax5sh6hthwrelunhn2bfmrsb/post/3n4pp5u3e5n23
+mastodon_url: https://masto.ai/@seanmonstar/117790882653039062
 ---
 It's becoming easier and easier to submit pull requests. They just appear. Out of thin air. Maybe that's great! Maybe that's not. Either way, it's a lot of code. Some projects desire to ship whatever as fast as possible, and so clearly code review is in their way.
 
