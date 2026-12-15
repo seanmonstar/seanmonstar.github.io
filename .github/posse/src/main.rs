@@ -496,11 +496,11 @@ fn split_post_text(body: &str, max_len: usize) -> Vec<String> {
 }
 
 fn markdown_to_social_text(markdown: &str, site_url: Option<&str>) -> String {
-    let without_code = replace_code_fences(markdown);
-    transform_inline_links(&without_code, site_url)
+    let text = transform_blocks(markdown);
+    transform_inline_links(&text, site_url)
 }
 
-fn replace_code_fences(markdown: &str) -> String {
+fn transform_blocks(markdown: &str) -> String {
     let newline = if markdown.contains("\r\n") {
         "\r\n"
     } else {
@@ -533,7 +533,8 @@ fn replace_code_fences(markdown: &str) -> String {
         }
 
         if !in_fence {
-            out.push(line);
+            // Keep the paragraph break without posting the divider itself.
+            out.push(if trimmed.trim_end() == "---" { "" } else { line });
         }
     }
 
@@ -828,6 +829,14 @@ fn parse_markdown_file(content: &str) -> (HashMap<String, String>, String) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn dividers_separate_posts_without_becoming_posts() {
+        for markdown in ["One --- two.\n\n---\n\nThree.", "One --- two.\n --- \nThree."] {
+            let text = markdown_to_social_text(markdown, None);
+            assert_eq!(split_post_text(&text, 300), ["One --- two.", "Three."]);
+        }
+    }
 
     #[test]
     fn bsky_link_facets_finds_multiple_links() {
