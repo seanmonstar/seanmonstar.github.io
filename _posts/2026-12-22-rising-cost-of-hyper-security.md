@@ -8,6 +8,7 @@ tags:
 - security
 - open-source
 - llms
+- bestof
 ---
 Security reports are up, up, up. I've been watching it happen to the world. This past quarter, I got to feel it with [hyper][]. I'm no longer missing out.
 

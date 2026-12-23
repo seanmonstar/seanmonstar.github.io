@@ -4,7 +4,6 @@ title: Guard and Default Operators of JavaScript
 date: '2008-12-24T14:48:00-05:00'
 tags:
 - javascript
-- bestof
 tumblr_url: https://seanmonstar.com/post/707078771/guard-and-default-operators
 ---
 Programming languages with C-style syntax all have logical operators for AND, OR, and NOT. They are &&, ||, and !, respectively. In Javascript, the way the languages determines logical operations and the values Javascript treats as true or false lead to people using the AND and OR operators for _guard and default situations_ . Let me explain.

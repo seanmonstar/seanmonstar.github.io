@@ -4,7 +4,6 @@ title: Gmail Bridge for Persona
 date: '2013-08-08T18:22:00-04:00'
 tags:
 - mozilla
-- bestof
 tumblr_url: https://seanmonstar.com/post/57737181854/gmail-bridge-for-persona
 ---
 Since [shifting to the Identity team](http://seanmonstar.com/blog/moved-to-identity/) last year, I’ve been working hard on making Persona a true solution to the login problem of the web. As I said then:

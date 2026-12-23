@@ -4,7 +4,6 @@ title: PHP Error Suppression Performance
 date: '2010-08-05T16:22:00-04:00'
 tags:
 - php
-- bestof
 tumblr_url: https://seanmonstar.com/post/909029460/php-error-suppression-performance
 ---
 Sometimes, a function might cause a warning, like when you’re messing around with files. It might be tempting to just prepend an [`@`](http://us2.php.net/operators.errorcontrol) to the function, and live on. But being curious, I researched if this does much harm besides being sloppy/lazy. It turns out there are performance costs for doing so as well.

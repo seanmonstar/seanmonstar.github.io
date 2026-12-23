@@ -4,7 +4,6 @@ title: Make the DOM Update Faster
 date: '2010-02-12T11:45:00-05:00'
 tags:
 - javascript
-- bestof
 tumblr_url: https://seanmonstar.com/post/708943208/make-the-dom-update-faster
 ---
 We’ve already learned that to make our Javascript load faster, we should be listening for a [domready event](http://mootools.net/docs/core/Utilities/DomReady) instead othe window onload event. However, sometimes, you can actually make too much Javascript reliant on that sacred event. And when you do that, you can get quite the jump or flicker in older browsers.

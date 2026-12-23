@@ -4,7 +4,6 @@ title: Requiring Login to CakePHP Admin
 date: '2009-07-09T12:29:00-04:00'
 tags:
 - php
-- bestof
 tumblr_url: https://seanmonstar.com/post/707166936/requiring-login-to-cakephp-admin
 ---
 For some of my freelance clients, I have provided a home-brewed CMS, built using CakePHP, since I’d already used Cake for the rest of their web-site. I wanted to create a couple users, and an interface to be able to create pages that made up the navigation and content.

@@ -4,7 +4,6 @@ title: Extending Django Models, Managers, And QuerySets
 date: '2009-11-25T11:10:00-05:00'
 tags:
 - python
-- bestof
 tumblr_url: https://seanmonstar.com/post/708862164/extending-django-models-managers-and-querysets
 ---
 In a recent pet project, I’m exploring Django. As I’m used to in our PHP framework, [I like to extend Models](http://seanmonstar.com/blog/automagic-prefixes-for-model-fields/) with methods that a model should keep contained, and then I can call multiple times elsewhere in the Controller <ins>View in Django (don’t start me on the stupidity of the naming scheme)</ins>. In PHP, it’s a bit more straight forward: You can simply write some new functions inside the class. In Django, it was a little more complicated. I explored several different parts that all affect writing methods that should be contained in the Model area of the application.

@@ -4,7 +4,6 @@ title: 4 Ways Functions Mess With this
 date: '2009-07-22T13:28:00-04:00'
 tags:
 - javascript
-- bestof
 tumblr_url: https://seanmonstar.com/post/707068021/4-ways-functions-mess-with-this
 ---
 In JavaScript, the `this` keyword can be a tricky thing. It’s trickiness comes from how functions behave differently depending on how you call them. What? You can call them differently? Yep! There’s 4 major invocation patterns for a function, so let’s see how each works, and how they handle `this`.

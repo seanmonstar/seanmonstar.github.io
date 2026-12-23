@@ -4,7 +4,6 @@ title: Overloading Objects in PHP
 date: '2008-12-18T05:00:00-05:00'
 tags:
 - php
-- bestof
 tumblr_url: https://seanmonstar.com/post/708657446/overloading-objects-in-php
 ---
 In PHP, objects are all dynamic. If you declare a variable for object after instantiation, it just throws it right in, no questions asked. Much friendlier than, say, Java, where you absolutely must define a variable prior to use or the JVM will smite you. PHP also lets you define extra or different instructions when using a previously unknown variable with magic functions.
