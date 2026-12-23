@@ -89,6 +89,28 @@ a:visited {
       font-weight:500;
     }
     
+    .post-body h2:not(.post-title),
+    .post-body h3 {
+      position: relative;
+
+      &::before {
+        position: absolute;
+        top: -0.1em;
+        right: 100%;
+        margin-right: 0.5em;
+        color: #f99;
+        letter-spacing: 0;
+      }
+    }
+
+    .post-body h2:not(.post-title)::before {
+      content: "§";
+    }
+
+    .post-body h3::before {
+      content: "¶";
+    }
+
     .post-body h2:not(.post-title) {
       font-size: 1em;
       font-family:Roboto, Verdana, sans-serif;
@@ -100,9 +122,9 @@ a:visited {
 
     .post-body hr {
       border: 0;
-      margin: 3em 0;
+      margin: 2em 0;
       overflow: visible;
-      color: #999;
+      color: #f99;
       text-align: left;
     }
 
@@ -115,7 +137,7 @@ a:visited {
     }
 
     .post-body h3 {
-      color: #777;
+      color: #555;
       font-size: 0.9em;
       font-family:Roboto, Verdana, sans-serif; 
       font-weight:400; 
